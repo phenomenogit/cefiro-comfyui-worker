@@ -1,8 +1,12 @@
-name: build-im
+name:
+
+build-image
+
+on:
 
 push:
 
-workflow_dispa
+workflow_dispatch:
 
 permissions:
 
@@ -14,8 +18,6 @@ jobs:
 
 build:
 
-Muse
-
 runs-on: ubuntu-latest
 
 steps:
@@ -26,11 +28,11 @@ run:
 
 sudo rm -rf /usr/share/d otnet /usr/local/lib/android /opt/ ghc /opt/hostedtoolcache/CodeQL sudo docker image prune
 
---all --force || true
+--all
 
 v3
 
--
+--force || true
 
 uses: actions/checkout@v4
 
@@ -42,26 +44,24 @@ registry: ghcr.io
 
 username: ${{ github.act
 
-or
+or }}
 
-}}
+passwor
 
-password: ${{ secrets.GI
+secrets.GI
 
 THUB_TOKEN }}
 
-uses: docker/build-push-ac
+uses:
 
-tion@v6
+docker/build-push-action@v6
 
 with:
 
-↓
+context:
 
-context
-
-push:
+push: true
 
 tags: ghcr.io/phenomenog
 
-it/cefiro
+it/cefiro-comfyui-worker:latest
