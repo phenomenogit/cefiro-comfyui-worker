@@ -1,0 +1,67 @@
+name: build-im
+
+push:
+
+workflow_dispa
+
+permissions:
+
+contents: read
+
+packages: write
+
+jobs:
+
+build:
+
+Muse
+
+runs-on: ubuntu-latest
+
+steps:
+
+name: Free disk space
+
+run:
+
+sudo rm -rf /usr/share/d otnet /usr/local/lib/android /opt/ ghc /opt/hostedtoolcache/CodeQL sudo docker image prune
+
+--all --force || true
+
+v3
+
+-
+
+uses: actions/checkout@v4
+
+uses: docker/login-action@
+
+with:
+
+registry: ghcr.io
+
+username: ${{ github.act
+
+or
+
+}}
+
+password: ${{ secrets.GI
+
+THUB_TOKEN }}
+
+uses: docker/build-push-ac
+
+tion@v6
+
+with:
+
+↓
+
+context
+
+push:
+
+tags: ghcr.io/phenomenog
+
+it/cefiro
