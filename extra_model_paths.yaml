@@ -12,3 +12,7 @@ runpod_volume:
     unet: models/unet/
     style_models: models/style_models/
     diffusion_models: models/diffusion_models/
+    pulid: models/pulid/
+    insightface: models/insightface/
+    facexlib: models/facexlib/
+    text_encoders: models/text_encoders/
